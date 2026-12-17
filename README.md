@@ -1,9 +1,9 @@
 # Odoo Mobile — Releases
 
-Official Android APK releases for **Odoo Mobile**, a Tailscale & self-hosted Odoo wrapper with mobile bottom navigation, multi-server & multi-user profile switching, and background Discuss push notifications.
+Official Android APK releases for **Odoo Mobile**, a Tailscale & self-hosted Odoo wrapper with Bootstrap vector icons, mobile bottom navigation, multi-server & multi-user profile switching, and background Discuss push notifications.
 
 ## Direct Download
-- **[Download Odoo Mobile v1.2.0 APK](https://github.com/rony-dr/red-odoo-assistant-releases/releases/download/v1.2.0/odoo-mobile-v1.2.0.apk)**
+- **[Download Odoo Mobile v1.2.1 APK](https://github.com/rony-dr/red-odoo-assistant-releases/releases/download/v1.2.1/odoo-mobile-v1.2.1.apk)**
 
 ## Quick Setup
 1. Download and install the APK on your Android phone (allow installing from unknown sources if prompted).
