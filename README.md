@@ -1,12 +1,12 @@
 # Odoo Mobile — Releases
 
-Official Android APK releases for **Odoo Mobile**, a Tailscale & self-hosted Odoo wrapper with automatic server/database detection and background Discuss push notifications.
+Official Android APK releases for **Odoo Mobile**, a Tailscale & self-hosted Odoo wrapper with mobile bottom navigation, multi-server & multi-user profile switching, and background Discuss push notifications.
 
 ## Direct Download
-- **[Download Odoo Mobile v1.1.0 APK](https://github.com/rony-dr/red-odoo-assistant-releases/releases/download/v1.1.0/odoo-mobile-v1.1.0.apk)**
+- **[Download Odoo Mobile v1.2.0 APK](https://github.com/rony-dr/red-odoo-assistant-releases/releases/download/v1.2.0/odoo-mobile-v1.2.0.apk)**
 
 ## Quick Setup
 1. Download and install the APK on your Android phone (allow installing from unknown sources if prompted).
-2. Open **Odoo Mobile** and allow **Notifications** when prompted.
-3. Enter your Odoo URL (e.g., `https://red.tail2721ec.ts.net`), tap **Detect Server & Databases**, pick your database, optionally paste your Gemini API key for background notifications, and tap **Connect & Open Odoo**.
+2. Open **Odoo Mobile** and go to the **Servers** tab to add your Odoo server (auto-detects Tailscale, Local Self-Hosted, Self-Hosted, or Odoo Cloud and lists databases) and save multiple servers or user profiles.
+3. Go to the **Settings** tab to grant **Notifications** and **Mic & Camera** permissions, paste your Gemini Odoo API key, and toggle background notifications.
    *(For security, API keys are never bundled inside the public APK.)*
